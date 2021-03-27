@@ -59,8 +59,16 @@ group :test do
       gem 'rails-html-sanitizer', '< 1.4.0'
     end
   else
+<<<<<<< HEAD
     gem 'actionmailer', ['>= 3.0', '< 9.0']
     gem 'activerecord', ['>= 3.0', '< 9.0']
+||||||| parent of 25b0a43 (  * dependencies fixed)
+    gem 'actionmailer', ['>= 3.0', '< 6.2']
+    gem 'activerecord', ['>= 3.0', '< 6.2']
+=======
+    gem 'actionmailer', ['>= 3.0', '< 7.1']
+    gem 'activerecord', ['>= 3.0', '< 7.1']
+>>>>>>> 25b0a43 (  * dependencies fixed)
   end
   gem 'net-smtp' if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new('3.1.0')
   gem 'rspec', '>= 3'
